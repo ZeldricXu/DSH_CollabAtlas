@@ -22,6 +22,13 @@
     "docs/COLLAB-CENTER-UPGRADE.zh.md",
     "icon.svg",
     "README.md",
+    "README.en.md",
+    "docs/center-overview.png",
+    "docs/center-dark.png",
+    "docs/center-map.png",
+    "docs/center-overview.en.png",
+    "docs/center-dark.en.png",
+    "docs/center-map.en.png",
     "CHANGELOG.md",
     "LICENSE"
   ],

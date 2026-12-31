@@ -18,7 +18,8 @@ const client=(await read('client.js'))
 if(client.split(kind).length!==3 || !client.includes('load({ id: '+JSON.stringify(legacy.name)))
   throw Error('Check the Creator module/slot identity before packaging')
 await fs.mkdir(path.join(output,'locale'),{recursive:true})
-for(const file of ['index.js','src/host','icon.svg','README.md','LICENSE']) {
+const docs = pkg.files.filter(file => file.startsWith('docs/') || file.startsWith('README'))
+for(const file of ['index.js','src/host','icon.svg','LICENSE','CHANGELOG.md',...docs]) {
   await fs.cp(path.join(root,file),path.join(output,file),{recursive:true})
 }
 await fs.writeFile(path.join(output,'client.js'),client)
@@ -30,6 +31,6 @@ for(const lang of ['zh','en']){
 legacy.description=pkg.description
 legacy.version='1.1.0'
 legacy.engines.dsh='^0.4.0-rc.1'
-legacy.files=pkg.files.filter(file=>!file.startsWith('docs/') && file!=='CHANGELOG.md')
+legacy.files=pkg.files
 legacy.dsh.client={...pkg.dsh.client,immediately:true}
 await fs.writeFile(path.join(output,'package.json'),JSON.stringify(legacy,null,2)+'\n')
