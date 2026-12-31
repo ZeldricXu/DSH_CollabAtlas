@@ -1,0 +1,25 @@
+node_modules/
+.lab/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db
+
+# Local design archive and historical captures
+/docs/*.png
+!/docs/center-overview.png
+!/docs/center-dark.png
+!/docs/center-map.png
+/docs/*.svg
+/docs/DSH-NATIVE-UI.md
+/docs/FLOW-UPGRADE.md
+/docs/PIXEL-NEURAL-REDESIGN.md
+/references/*.css
+/references/lab-mock-snippet.js
+/references/creator-plugin-*/client.original.js
+/references/creator-plugin-*/client.pre-native.js

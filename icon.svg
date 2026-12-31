@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Collaboration view">
+  <defs>
+    <linearGradient id="atlas-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e2a44"/>
+      <stop offset="1" stop-color="#121722"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#atlas-bg)" stroke="#6ea8fe" stroke-opacity=".45"/>
+  <g fill="none" stroke="#6ea8fe" stroke-width="2.2" stroke-linecap="round" opacity=".9">
+    <path d="M32 17 C24 26 20 30 16 38"/>
+    <path d="M32 17 C40 26 44 30 48 38"/>
+    <path d="M16 38 C20 45 24 46 28 49"/>
+    <path d="M48 38 C44 46 38 48 36 49"/>
+  </g>
+  <g>
+    <circle cx="32" cy="17" r="6" fill="#6ea8fe"/>
+    <circle cx="16" cy="38" r="4.5" fill="#3fb950"/>
+    <circle cx="48" cy="38" r="4.5" fill="#d29922"/>
+    <circle cx="28" cy="49" r="3.2" fill="#a78bfa"/>
+    <circle cx="36" cy="49" r="3.2" fill="#a78bfa"/>
+  </g>
+  <circle cx="45" cy="23" r="1.8" fill="#6ea8fe"/>
+<circle cx="20" cy="24" r="1.4" fill="#6ea8fe" opacity=".7"/>
+</svg>

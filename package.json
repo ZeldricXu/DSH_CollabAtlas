@@ -1,0 +1,61 @@
+{
+  "name": "dsh-collab-atlas",
+  "version": "0.2.0",
+  "description": "Read-only DSH collaboration center for execution, task dependencies and agent deliveries.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src/host",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/COLLAB-CENTER-UPGRADE.zh.md",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "test": "node scripts/build-client.mjs --check && node --test test/*.test.mjs",
+    "prepack": "npm run build",
+    "test:browser": "node scripts/qa-center.mjs",
+    "build:creator": "node scripts/build-creator.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-session-status"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}

@@ -1,0 +1,79 @@
+.ca{--atlas-bg:var(--dsw-alias-bg-base,#fff);--atlas-layer:var(--dsw-alias-bg-layer-1,#f8f9fb);--atlas-layer2:var(--dsw-alias-bg-layer-2,#edf0f5);--atlas-text:var(--dsw-alias-label-primary,#212329);--atlas-text2:var(--dsw-alias-label-secondary,#606672);--atlas-text3:var(--dsw-alias-label-tertiary,#737885);--atlas-brand:var(--dsw-alias-brand-primary,#275ed0);--atlas-border:var(--dsw-alias-border-l1,#e8e9ed);--atlas-border2:var(--dsw-alias-border-l2,#d9dce1);--atlas-err:#c3383e;--atlas-warn:#ae6710;--atlas-ok:#199962;font-size:13px;line-height:1.55;container:atlas / inline-size}
+body[data-ds-dark-theme] .ca{--atlas-bg:#212225;--atlas-layer:#292a2e;--atlas-layer2:#34353b;--atlas-text:#f0f1f4;--atlas-text2:#bfc2ca;--atlas-text3:#a5aab4;--atlas-brand:#8bb2ff;--atlas-border:#383a40;--atlas-border2:#474b53;--atlas-err:#ff9094;--atlas-warn:#f2be70;--atlas-ok:#56d29b}
+.ca :is(button,summary){cursor:pointer}
+.ca button:disabled{opacity:.5;cursor:default}
+.ca :focus-visible{outline:2px solid var(--atlas-brand);outline-offset:-2px}
+.ca :is(.ca-link,.ca-btn,.ca-refresh,.ca-task,.ca-person,nav button){color:inherit;background:transparent;border:0;border-radius:6px;font:inherit;text-align:left;min-width:0;padding:3px 6px;overflow-wrap:anywhere}
+.ca :is(button,summary):hover:not(:disabled){background-color:var(--atlas-layer2)}
+.ca .ca-btn{border:1px solid var(--atlas-border2);font-size:12px;padding:4px 9px}
+.ca .ca-link{color:var(--atlas-brand);font-size:12px;font-weight:500}
+.ca .ca-line,.ca-actions,.ca h3,.ca-meta,.ca-person{display:flex;align-items:center;gap:8px;min-width:0}
+.ca-line,.ca-actions,.ca-meta{flex-wrap:wrap}
+.ca .ca-result>b{margin-right:auto}
+.ca .ca-result svg{margin:0}
+.ca .ca-line:not(.ca-result)>:first-child{margin-right:auto}
+.ca .ca-line>b{overflow-wrap:anywhere}
+.ca h3 .ca-link{margin-left:auto}
+.ca .ca-header{padding:8px 13px;flex-wrap:nowrap;gap:4px}
+.ca-header b{font-size:14px}
+.ca .ca-health{color:var(--atlas-text2);font-size:11px}
+.ca-health:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--atlas-warn);margin:0 5px 1px}
+.ca-health[data-live=true]:before{background:var(--atlas-ok)}
+.ca .ca-refresh{font-size:17px;line-height:1}
+.ca nav{display:flex;flex:none;padding:0 10px;border-bottom:1px solid var(--atlas-border)}
+.ca nav button{flex:1;text-align:center;color:var(--atlas-text2);padding:6px 1px 8px;font-size:12px;border-radius:4px 4px 0 0}
+.ca nav button[aria-pressed=true]{box-shadow:inset 0 -2px var(--atlas-brand);color:var(--atlas-brand);font-weight:600}
+.ca-scroll{overflow:auto;min-height:0;flex:1;padding:0 15px 20px;overflow-wrap:anywhere;scrollbar-width:thin}
+.ca h3{font-size:13px;margin:17px 0 4px;font-weight:650}
+.ca :is(small,time),.ca-meta,.ca p,.ca summary{color:var(--atlas-text2);font-size:12px;font-weight:400}
+.ca time,.ca-meta{font-variant-numeric:tabular-nums;font-size:11px}
+.ca .ca-metrics{padding:16px 0 9px;border-bottom:1px solid var(--atlas-border)}
+.ca .ca-metrics strong{font-size:19px;line-height:1.2;letter-spacing:-.5px}
+.ca .ca-metrics .ca-line:not(.ca-result)>b{margin:0}
+.ca .ca-metrics small{margin-left:auto}
+.ca progress{display:block;appearance:none;width:100%;border:0;height:5px;margin:10px 0 5px;overflow:hidden;border-radius:4px}
+.ca progress::-webkit-progress-bar{background:var(--atlas-layer2)}
+.ca progress::-webkit-progress-value{background:var(--atlas-brand);border-radius:5px}
+.ca article{padding:10px 0;border-bottom:1px solid var(--atlas-border)}
+.ca p{margin:5px 0;white-space:pre-wrap}
+.ca .ca-actions{gap:5px;margin:5px 0 0 -4px}
+.ca article.ca-alert,.ca article.ca-detail{background:color-mix(in srgb,var(--tone,var(--atlas-brand)) 6%,var(--atlas-bg));border:1px solid color-mix(in srgb,var(--tone,var(--atlas-brand)) 22%,var(--atlas-bg));margin:8px 0;border-radius:10px;padding:10px 12px}
+.ca .ca-alert{--tone:var(--atlas-warn)}
+.ca .ca-danger{--tone:var(--atlas-err)}
+.ca-alert b,.ca-banner{color:var(--tone,var(--atlas-warn))}
+.ca-alert .ca-actions time{margin-left:auto}
+.ca-banner{background:var(--atlas-layer);padding:5px 12px;font-size:12px}
+.ca .ca-person{padding:2px;flex:1 1 128px}
+.ca .ca-person>span{display:grid;min-width:0;gap:1px}
+.ca .ca-person :is(b,small){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ca svg{flex:none}
+.ca .ca-meta{margin-top:4px;gap:5px 12px}
+.ca article .ca-meta{padding-left:40px}
+.ca-meta [data-state=running]{color:var(--atlas-ok)}
+.ca .ca-task{display:block;width:100%;padding:8px 5px;border-bottom:1px solid var(--atlas-border);border-radius:0}
+.ca .ca-task>small{display:block}
+.ca .ca-task[aria-pressed=true],.ca .ca-btn[aria-pressed=true]{background:var(--atlas-layer2)}
+.ca details{padding:6px 0}
+.ca summary{padding:6px 2px;font-weight:500}
+.ca .ca-body,.ca textarea{display:block;background:var(--atlas-layer);white-space:pre-wrap;overflow-wrap:anywhere;max-height:260px;overflow:auto;width:100%;margin:6px 0;padding:10px;border-radius:8px;border:1px solid var(--atlas-border);font:inherit;color:var(--atlas-text)}
+.ca .ca-preview{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.ca .ca-level{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+.ca .ca-level+.ca-level:before{display:block;content:"↓";width:100%;text-align:center;color:var(--atlas-text3)}
+.ca .ca-graph{padding:0;display:flex;flex-direction:column}
+.ca .dsh-atlas-stage{min-height:155px}
+.ca .dsh-atlas-inspector{box-shadow:none;border-radius:0;position:static;max-height:48%;width:100%;overflow:auto;flex:none}
+.ca-evidence{max-height:22%;overflow:auto;flex:none}
+.ca-records .dsh-atlas-timeline{max-height:none;height:65vh;min-height:270px;margin:0 -8px}
+.ca select{max-width:100%;color:var(--atlas-text);background:var(--atlas-layer);border:1px solid var(--atlas-border2)}
+.ca .dsh-atlas-tl-replay{flex-wrap:wrap}
+.ca .dsh-atlas-tl-list{scrollbar-width:thin}
+.ca .dsh-atlas-dot{animation:none}
+@container atlas (width < 350px){.ca-scroll:not(.ca-graph){padding-inline:10px}.ca nav button{font-size:11px}.ca .ca-alert .ca-actions time{display:none}}
+
+.ca .dsh-atlas-btn{color:var(--atlas-text)}
+.ca .dsh-atlas-node-meta{line-height:1.2}
+.ca .dsh-atlas-stage{background-image:none}
+
+.ca .dsh-atlas-edge[role=button]:is(:hover,:focus-visible){stroke-width:3px;opacity:1!important}
+.ca .dsh-atlas-edge[role=button]{stroke-width:1.8px}
+.ca .ca-evidence{padding:4px 12px}

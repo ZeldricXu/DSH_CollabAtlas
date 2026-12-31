@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Collaboration view",
+    "description": "A read-only live view of the current Session's DSH multi-agent collaboration in the right sidebar. It reads committed Session logs and shows the lead, subagents, agent-to-agent messages, settlement notices, and shared tasks. Click a member, line, task, or event to inspect structured details; filter by messages, settlements, or tasks; scrub or play back how the collaboration formed. It adds no tools, prompt text, model context, Agent actions, or network access, and unloads with its own tab and route."
+  }
+}
